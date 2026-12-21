@@ -1,4 +1,13 @@
-img, video{
+mg, video{
     max-width: 100%;
     height: auto;
+}
+
+p{
+     color: #c90c00; 
+}
+
+body{
+    
+    background-color: forestgreen
 }
