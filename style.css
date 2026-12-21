@@ -1,13 +1,24 @@
-mg, video{
+img, video{
     max-width: 100%;
     height: auto;
 }
 
 p{
-     color: #c90c00; 
+     color: #4f0803; 
 }
 
 body{
     
-    background-color: forestgreen
+    background-color: #32ca32;
+}
+htmi{
+    font-size:100%;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+h2{
+    font-size: 2rem;
 }
